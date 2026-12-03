@@ -1,0 +1,864 @@
+
+/* ==========================================
+   LITERATURE & LEGACY
+   THE GRAND HERITAGE COLLECTION
+   18 COLOUR LUXURY PALETTE
+========================================== */
+
+:root {
+    --emerald: #174A38;
+    --pine: #245640;
+    --olive: #626B42;
+    --sage: #899078;
+    --moss: #73704D;
+
+    --espresso: #49372F;
+    --cocoa: #382820;
+    --chestnut: #76513D;
+    --walnut: #8A674D;
+
+    --terracotta: #A65D45;
+    --sienna: #B46C4E;
+
+    --burgundy: #542B35;
+    --wine: #713E4A;
+
+    --gold: #C5A15D;
+    --brass: #A98950;
+
+    --taupe: #B9A184;
+    --champagne: #E2D0AE;
+    --sand: #C6AE89;
+}
+
+/* ==========================================
+   GENERAL
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--taupe);
+    color: var(--cocoa);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-weight: normal;
+}
+
+a {
+    transition: 0.3s ease;
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 18px;
+    background: var(--emerald);
+    border-bottom: 3px solid var(--gold);
+}
+
+nav a {
+    color: var(--champagne);
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+/* ==========================================
+   SHARED DECORATIVE TEXT
+========================================== */
+
+.eyebrow {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+/* ==========================================
+   HOME PAGE
+========================================== */
+
+.home-page {
+    background: var(--taupe);
+}
+
+.home-page .hero {
+    text-align: center;
+    padding: 95px 20px 85px;
+    background: linear-gradient(
+        135deg,
+        var(--emerald),
+        var(--pine),
+        var(--moss)
+    );
+    border-bottom: 4px solid var(--gold);
+}
+
+.home-page .hero h1 {
+    color: var(--champagne);
+    font-size: clamp(34px, 7vw, 58px);
+    margin: 15px 0;
+}
+
+.home-page .hero h2 {
+    color: var(--gold);
+    font-size: 22px;
+    font-style: italic;
+}
+
+.home-page .hero p:not(.eyebrow) {
+    color: var(--sand);
+}
+
+.home-page hr {
+    border: none;
+    border-top: 2px solid var(--brass);
+    width: 65%;
+    margin: 35px auto;
+}
+
+/* ==========================================
+   BOOK INDEX
+========================================== */
+
+#book-index {
+    max-width: 760px;
+    margin: 55px auto;
+    padding: 35px;
+    background: var(--espresso);
+    border: 2px solid var(--gold);
+    border-top: 5px solid var(--terracotta);
+    box-shadow: 0 10px 28px rgba(56, 40, 32, 0.22);
+}
+
+#book-index h2 {
+    color: var(--champagne);
+    text-align: center;
+    font-size: 32px;
+}
+
+.index-subtitle {
+    color: var(--sand);
+    text-align: center;
+    font-style: italic;
+}
+
+#book-index ol {
+    padding-left: 35px;
+}
+
+#book-index li {
+    padding: 12px 8px;
+    color: var(--gold);
+    border-bottom: 1px solid var(--walnut);
+}
+
+#book-index li::marker {
+    color: var(--sienna);
+}
+
+#book-index a {
+    color: var(--champagne);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+#book-index a:hover {
+    color: var(--gold);
+    padding-left: 6px;
+}
+
+/* ==========================================
+   REVIEWS PAGE
+========================================== */
+
+.reviews-page {
+    background: var(--sand);
+}
+
+.reviews-page .page-header {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(
+        135deg,
+        var(--burgundy),
+        var(--wine),
+        var(--chestnut)
+    );
+    border-bottom: 4px solid var(--gold);
+}
+
+.reviews-page .page-header h1 {
+    color: var(--champagne);
+    font-size: 46px;
+    margin: 10px 0;
+}
+
+.reviews-page .page-header p:not(.eyebrow) {
+    color: var(--sand);
+}
+
+.reviews-intro {
+    text-align: center;
+    padding: 35px 20px 15px;
+}
+
+.reviews-intro h2 {
+    color: var(--burgundy);
+    font-size: 30px;
+}
+
+.reviews-intro p {
+    color: var(--espresso);
+}
+
+.book-card {
+    max-width: 850px;
+    margin: 35px auto 65px;
+    padding: 40px;
+    background: var(--cocoa);
+    border: 2px solid var(--brass);
+    border-left: 6px solid var(--terracotta);
+    box-shadow: 0 10px 30px rgba(56, 40, 32, 0.2);
+}
+
+.book-card h2 {
+    color: var(--gold);
+    font-size: 30px;
+}
+
+.book-card h3 {
+    color: var(--champagne);
+    border-bottom: 1px solid var(--brass);
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+.book-card p {
+    color: var(--sand);
+}
+
+.book-card strong {
+    color: var(--gold);
+}
+
+.rating {
+    display: inline-block;
+    background: var(--burgundy);
+    color: var(--champagne);
+    padding: 7px 15px;
+    border: 1px solid var(--gold);
+    border-radius: 3px;
+}
+
+/* ==========================================
+   ABOUT PAGE
+========================================== */
+
+.about-page {
+    background: var(--sage);
+}
+
+.about-page .page-header {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(
+        135deg,
+        var(--pine),
+        var(--olive),
+        var(--sage)
+    );
+    border-bottom: 4px solid var(--gold);
+}
+
+.about-page .page-header h1 {
+    color: var(--champagne);
+    font-size: 44px;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 40px;
+    background: var(--espresso);
+    border: 2px solid var(--gold);
+    border-top: 5px solid var(--brass);
+    box-shadow: 0 8px 25px rgba(56, 40, 32, 0.2);
+}
+
+.about-content h2 {
+    color: var(--gold);
+}
+
+.about-content p {
+    color: var(--champagne);
+}
+
+.about-quote {
+    margin: 30px 0;
+    padding: 20px;
+    background: var(--burgundy);
+    border-left: 5px solid var(--gold);
+    color: var(--champagne);
+    font-style: italic;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: var(--emerald);
+    color: var(--champagne);
+    border-top: 3px solid var(--gold);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 600px) {
+
+    nav {
+        gap: 20px;
+        padding: 15px 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .home-page .hero {
+        padding: 65px 18px;
+    }
+
+    .home-page .hero h1 {
+        font-size: 36px;
+    }
+
+    .home-page .hero h2 {
+        font-size: 19px;
+    }
+
+    #book-index {
+        margin: 30px 15px;
+        padding: 25px 20px;
+    }
+
+    .reviews-page .page-header,
+    .about-page .page-header {
+        padding: 45px 15px;
+    }
+
+    .reviews-page .page-header h1,
+    .about-page .page-header h1 {
+        font-size: 36px;
+    }
+
+    .book-card,
+    .about-content {
+        margin: 25px 15px 40px;
+        padding: 25px 20px;
+    }
+}
+
+/* CHANAKYA NITI — OLIVE & ANTIQUE GOLD */
+
+.review-olive {
+    background: #626B42;
+    border-left: 6px solid #C5A15D;
+    color: #E2D0AE;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(56, 40, 32, 0.18);
+}
+
+.review-olive h2 {
+    color: #E2D0AE;
+    border-bottom: 1px solid #C5A15D;
+    padding-bottom: 12px;
+}
+
+.review-olive h3 {
+    color: #F0D18C;
+    margin-top: 28px;
+}
+
+.review-olive p {
+    color: #F0E5CE;
+    line-height: 1.8;
+}
+
+.review-olive strong {
+    color: #F0D18C;
+}
+
+@media (max-width: 600px) {
+    .review-olive {
+        padding: 20px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+}
+/* PERSONAL & PUBLIC RATINGS */
+
+.rating-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.rating-row p {
+    flex: 1;
+    min-width: 130px;
+    padding: 12px 15px;
+    background: rgba(197, 161, 93, 0.13);
+    border: 1px solid #C5A15D;
+    border-radius: 8px;
+    color: #E2D0AE;
+    margin: 0;
+}
+
+.rating-row strong {
+    color: #C5A15D;
+}
+
+@media (max-width: 400px) {
+    .rating-row {
+        flex-direction: column;
+    }
+}
+
+/* SURROUNDED BY PSYCHOPATHS — SAPPHIRE THEME */
+
+.review-blue {
+    background: #245078;
+    border-left: 6px solid #C5A15D;
+    color: #E2D0AE;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(56, 40, 32, 0.18);
+}
+
+.review-blue h2 {
+    color: #F0D9A8;
+    border-bottom: 1px solid #C5A15D;
+    padding-bottom: 12px;
+}
+
+.review-blue h3 {
+    color: #F0D9A8;
+    margin-top: 28px;
+}
+
+.review-blue p {
+    color: #F2E8D8;
+    line-height: 1.8;
+}
+
+.review-blue strong {
+    color: #F0D9A8;
+}
+
+@media (max-width: 600px) {
+    .review-blue {
+        padding: 20px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+}
+/* SURROUNDED BY LIARS — RUBY & CHAMPAGNE */
+
+.review-ruby {
+    background: #713E4A;
+    border-left: 6px solid #E2D0AE;
+    color: #F2E8D8;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(56, 40, 32, 0.2);
+}
+
+.review-ruby h2 {
+    color: #F0D9A8;
+    border-bottom: 1px solid #C5A15D;
+    padding-bottom: 12px;
+}
+
+.review-ruby h3 {
+    color: #F0D9A8;
+    margin-top: 28px;
+}
+
+.review-ruby p {
+    color: #F2E8D8;
+    line-height: 1.8;
+}
+
+.review-ruby strong {
+    color: #F0D9A8;
+}
+
+@media (max-width: 600px) {
+    .review-ruby {
+        padding: 20px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+}
+/* SURROUNDED BY IDIOTS — FOREST TEAL & GOLD */
+
+.review-teal {
+    background: #245640;
+    border-left: 6px solid #C5A15D;
+    color: #E2D0AE;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(56, 40, 32, 0.18);
+}
+
+.review-teal h2 {
+    color: #F0D9A8;
+    border-bottom: 1px solid #C5A15D;
+    padding-bottom: 12px;
+}
+
+.review-teal h3 {
+    color: #F0D9A8;
+    margin-top: 28px;
+}
+
+.review-teal p {
+    color: #F2E8D8;
+    line-height: 1.8;
+}
+
+.review-teal strong {
+    color: #F0D9A8;
+}
+
+@media (max-width: 600px) {
+    .review-teal {
+        padding: 20px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+}
+/* ASTROLOGY — CELESTIAL MIDNIGHT BLUE & GOLD */
+
+.review-celestial {
+    background: #263A58;
+    border-left: 6px solid #C5A15D;
+    color: #E2D0AE;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(56, 40, 32, 0.18);
+}
+
+.review-celestial h2 {
+    color: #F0D9A8;
+    border-bottom: 1px solid #C5A15D;
+    padding-bottom: 12px;
+}
+
+.review-celestial h3 {
+    color: #F0D9A8;
+    margin-top: 28px;
+}
+
+.review-celestial p {
+    color: #F2E8D8;
+    line-height: 1.8;
+}
+
+.review-celestial strong {
+    color: #F0D9A8;
+}
+
+@media (max-width: 600px) {
+    .review-celestial {
+        padding: 20px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+}
+/* HOW TO WIN FRIENDS — BURGUNDY & CHAMPAGNE */
+
+.review-burgundy {
+    background: #542B35;
+    border-left: 6px solid #E2D0AE;
+    color: #E2D0AE;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(56, 40, 32, 0.18);
+}
+
+.review-burgundy h2 {
+    color: #F0D9A8;
+    border-bottom: 1px solid #C5A15D;
+    padding-bottom: 12px;
+}
+
+.review-burgundy h3 {
+    color: #F0D9A8;
+    margin-top: 28px;
+}
+
+.review-burgundy p {
+    color: #F2E8D8;
+    line-height: 1.8;
+}
+
+.review-burgundy strong {
+    color: #F0D9A8;
+}
+
+@media (max-width: 600px) {
+    .review-burgundy {
+        padding: 20px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+}
+
+/* PSY-Q — AMETHYST PURPLE & ANTIQUE GOLD */
+
+.review-purple {
+    background: #49345F;
+    border-left: 6px solid #C5A15D;
+    color: #E2D0AE;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(56, 40, 32, 0.18);
+}
+
+.review-purple h2 {
+    color: #F0D9A8;
+    border-bottom: 1px solid #C5A15D;
+    padding-bottom: 12px;
+}
+
+.review-purple h3 {
+    color: #F0D9A8;
+    margin-top: 28px;
+}
+
+.review-purple p {
+    color: #F2E8D8;
+    line-height: 1.8;
+}
+
+.review-purple strong {
+    color: #F0D9A8;
+}
+
+@media (max-width: 600px) {
+    .review-purple {
+        padding: 20px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+}
+
+/* THE ORGANIZED MIND — ESPRESSO & ANTIQUE GOLD */
+
+.review-espresso {
+    background: #49372F;
+    border-left: 6px solid #C5A15D;
+    color: #E2D0AE;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(56, 40, 32, 0.18);
+}
+
+.review-espresso h2 {
+    color: #F0D9A8;
+    border-bottom: 1px solid #C5A15D;
+    padding-bottom: 12px;
+}
+
+.review-espresso h3 {
+    color: #F0D9A8;
+    margin-top: 28px;
+}
+
+.review-espresso p {
+    color: #F2E8D8;
+    line-height: 1.8;
+}
+
+.review-espresso strong {
+    color: #F0D9A8;
+}
+
+@media (max-width: 600px) {
+    .review-espresso {
+        padding: 20px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+}
+/* THINKING, FAST AND SLOW — CHARCOAL & COPPER */
+
+.review-copper {
+    background: #302F2D;
+    border-left: 6px solid #B77A50;
+    color: #E2D0AE;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.review-copper h2 {
+    color: #D9A477;
+    border-bottom: 1px solid #B77A50;
+    padding-bottom: 12px;
+}
+
+.review-copper h3 {
+    color: #D9A477;
+    margin-top: 28px;
+}
+
+.review-copper p {
+    color: #F0E7DC;
+    line-height: 1.8;
+}
+
+.review-copper strong {
+    color: #D9A477;
+}
+
+@media (max-width: 600px) {
+    .review-copper {
+        padding: 20px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+}
+/* THE INHERITANCE GAMES — MIDNIGHT SAPPHIRE */
+
+.review-sapphire {
+    background: #172B45;
+    border-left: 6px solid #A9B9CC;
+    color: #E1E8F0;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(15, 29, 48, 0.25);
+}
+
+.review-sapphire h2 {
+    color: #D5E2F0;
+    border-bottom: 1px solid #A9B9CC;
+    padding-bottom: 12px;
+}
+
+.review-sapphire h3 {
+    color: #C1D1E3;
+    margin-top: 28px;
+}
+
+.review-sapphire p {
+    color: #E8EDF4;
+    line-height: 1.8;
+}
+
+.review-sapphire strong {
+    color: #C1D1E3;
+}
+
+@media (max-width: 600px) {
+    .review-sapphire {
+        padding: 20px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+}
+/* FOUNDER SECTION */
+
+.founder-section {
+    margin-top: 45px;
+    padding: 30px;
+    background: #302F2D;
+    border-left: 5px solid #C5A15D;
+    border-radius: 12px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+}
+
+.founder-section .eyebrow {
+    color: #C5A15D;
+    letter-spacing: 2px;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.founder-section h2 {
+    color: #E2D0AE;
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.founder-title {
+    color: #C5A15D;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.founder-section p {
+    color: #F0E7DC;
+    line-height: 1.8;
+}
+
+.founder-signature {
+    color: #D9B77A !important;
+    font-style: italic;
+    border-top: 1px solid #76513D;
+    padding-top: 18px;
+    margin-top: 22px;
+}
+
+@media (max-width: 600px) {
+    .founder-section {
+        padding: 20px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+
+    .founder-section h2 {
+        font-size: 21px;
+    }
+}
